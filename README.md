@@ -14,3 +14,7 @@ keys, space, a click or a swipe change slides; F is full screen; `#n` opens slid
 sends each slide's time to ricky.now's analytics (site `anthropicmoma`, views `/pres/<n>`), shown under
 "The presentation" at ricky.now/admin/analytics. ricky.now trusts this origin in `svelte.config.js`.
 Rebuilt from the artifact with `build_pres.py` (kept beside the deck's working files, not here).
+
+## Other paths
+
+- `/presentation` forwards to https://anthropicmoma-board.web.app/endless/?ch=1 (for now). Change it in `presentation/index.html`.
